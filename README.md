@@ -3,7 +3,7 @@
 **Administration & E-commerce Operations | Team Supervision | Level 5 Diploma in IT**
 📍 Malta
 
-Administration professional supporting eight supermarket branches, with e-commerce operations experience supervising 30–35 staff and coordinating ~250–300 daily orders across Wolt, Bolt and a company app. Level 5 Diploma in Information Technology (eie Institute of Education, Malta, 2022–2024). I have not held a dedicated IT job title; my technical work comes from my studies, platform troubleshooting, automation workflows and the personal projects below.
+Administration professional supporting eight supermarket branches, with e-commerce operations experience supervising 30–35 staff and coordinating ~250–300 daily orders across Wolt, Bolt and a company app. Level 5 Diploma in Information Technology (eie Institute of Education, Malta, 2022–2024). I am currently expanding my technical skills through hands-on portfolio projects, building on my IT education and practical operational experience.
 
 ## Portfolio projects (personal, AI-assisted)
 Built with AI assistance; implementation generated with AI, based on problems from my operations and customer-care experience. Fictional/sample data only.
